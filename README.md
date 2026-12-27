@@ -30,13 +30,7 @@ The `data` folder is created on the first run with a few sample records.
 | `data/customers.dat` | `Customer` objects |
 | `data/loans.dat` | `Loan` objects |
 
-## How to run
 
-You need JDK 8 or newer. There are no extra libraries.
-
-On Windows, double-click `run.bat`.
-
-From an IDE, open this folder as the project, mark `src` as the source folder and run `librarymanagement.Main`.
 
 ## Code layout
 
