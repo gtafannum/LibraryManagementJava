@@ -1,0 +1,325 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+>>
+endobj
+2 0 obj
+<<
+/Count 4
+/Kids [ 3 0 R 9 0 R 11 0 R 13 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/Length 3382
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 9 Tf 10.8 TL ET
+.094118 .129412 .184314 rg
+BT 1 0 0 1 777.3688 18 Tm (Page 1) Tj T* ET
+q
+1 0 0 1 36 526.2756 cm
+q
+.172549 .309804 .560784 rg
+BT 1 0 0 1 0 5 Tm /F2 24 Tf 29 TL (Library Management) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 490.2756 cm
+q
+BT 1 0 0 1 0 20 Tm 15.5 TL /F1 11 Tf .094118 .129412 .184314 rg (Java Swing project, SWE-223 Object Oriented Programming) Tj  T* (Gazi Tafannum, 9th batch, ID: 252-134-024, BSc in Software Engineering, Metropolitan University, Sylhet) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 464.2756 cm
+q
+.172549 .309804 .560784 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Project description) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 428.2756 cm
+q
+.094118 .129412 .184314 rg
+BT 1 0 0 1 0 20 Tm /F1 11 Tf 15.5 TL (Library Management is a desktop program for a small library. It keeps track of the books on the shelf, the customers who borrow them, and every loan. It is a) Tj T* (Java version of my earlier library management project in Python.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 373.7756 cm
+q
+.094118 .129412 .184314 rg
+BT 1 0 0 1 0 35.5 Tm /F1 11 Tf 15.5 TL -0.079663 Tw (The librarian adds books with a code, a title, a writer, a category and the number of copies. Customers are added with their phone, email and join date. To lend) Tj T* 0 Tw -0.060318 Tw (a book, the librarian picks the customer and the book, then sets the borrow date and the due date. The available copies go down when a book is borrowed and) Tj T* 0 Tw (come back when a return date is set.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 350.2756 cm
+q
+.094118 .129412 .184314 rg
+BT 1 0 0 1 0 4.5 Tm /F1 11 Tf 15.5 TL (The program does not lend a book when no copy is left. A loan that is past its due date and not returned shows as overdue.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 324.2756 cm
+q
+.172549 .309804 .560784 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (How the records are kept) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 288.2756 cm
+q
+.094118 .129412 .184314 rg
+BT 1 0 0 1 0 20 Tm /F1 11 Tf 15.5 TL (There is no database. Each class is saved to its own file with object serialization. The files are read when the program opens, and a file is written again when) Tj T* (its records change.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 180.2756 cm
+q
+.172549 .309804 .560784 rg
+n 0 100 420 -25 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 81 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (File) Tj T* ET
+Q
+Q
+q
+1 0 0 1 176 81 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (What it keeps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 56 cm
+q
+.094118 .129412 .184314 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (data/books.dat) Tj T* ET
+Q
+Q
+q
+1 0 0 1 176 56 cm
+q
+.094118 .129412 .184314 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (List of Book objects) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 31 cm
+q
+.094118 .129412 .184314 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (data/customers.dat) Tj T* ET
+Q
+Q
+q
+1 0 0 1 176 31 cm
+q
+.094118 .129412 .184314 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (List of Customer objects) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 6 cm
+q
+.094118 .129412 .184314 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (data/loans.dat) Tj T* ET
+Q
+Q
+q
+1 0 0 1 176 6 cm
+q
+.094118 .129412 .184314 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (List of Loan objects) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.721569 .698039 .658824 RG
+.6 w
+n 0 100 m 420 100 l S
+n 0 0 m 420 0 l S
+n 0 0 m 0 100 l S
+n 420 0 m 420 100 l S
+n 0 75 m 420 75 l S
+n 0 50 m 420 50 l S
+n 0 25 m 420 25 l S
+n 170 0 m 170 100 l S
+Q
+Q
+Q
+ 
+
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+/F3 8 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Contents 10 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+10 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1020
+>>
+stream
+Gatm:>Ar7S'RnZ;p`?b.;+9d8]rbSr[E,d'eZ`[i3fXqJUd@rM]O*mb[M:Z*KE)Ygf]3We^'bH)$m@qkpKP)A])lp&%#gt6K#L$7iW^J3mi5]FE#@[!E"K0]`c;3@Y@>K`YWRqJ%"3'/@-?TRQ3C-Sk?p<-(0=k]4b<W`iW7";S*&,1%#n.1;&8XP8PuqQUDL.n-h.O0'X%!\7ZaESQ9RkF&_kNJf,Q>b*$)qt5Bin0,g%,a4V"lsQD?h&UEq]>E9l>/97l@)FX/5!n0CC;Kt-7O1h$:$$XKVC8*=OK8Fa$':J`Kb`(hE`p3Eek$Be7hB\Qahn-2s<:P)nP_P@,3n4CL`l5lKs%og7OP(JH*UL$q2'2\BBoI#9G6uQIVRKt#8pk5ctD*K[n3W+(nm<]rDLYetqF:TNFgaF=ms&;LDg?]r^b/_k/_N5^5;+$(M*+Cp4MW)ksZtr,pn&`G&r^h>\N]pVmXTu/KObEEOm$)XqK5sKDhRsTcp/YlIG'.L`2ItD\$/O+,kNkeVS'V[dBO>9$Eeq/Wh?u^F8frQ$\h6^ZUlXDt]\ZsU"oW9r9'te(LmBW\XtKH)VE5HWL&BpAD1-N+],j"tU*3YGm:sN)#S3r$4uQ#KFmr6;Vq%Tb$sL5_H$Rh9YiSpaSZ$:Wc!ZKn\CYKZk'^EV^Hm.J(+AE`ELW'EpL`J>\%Y'C@ai!&HWe>2Jc.2eIuuoUH#C4>U+=X[2G31J7e:YYoN.3nXQ&?7eoa>Df(Kf!H@MWc6VDHe/+2M"@c7gFD;A$<g;DI\*p;`Yf:o8E&U$[5[:2-KG0B3(8f/Z3jb1$Ik=];\=kfFNA[+fU%LOIUD//@^<Cge<\N`NDZ\C$Nic<:_%.("g*=&UK3P&G8J'duW0g'\H``\J-&>Z?hN9l%Wk<-c?7k[DQ)"4<']:%ARK<HnRM1$>2N]FfOr_(P#99^f"d;U'E5)j.,AZTa.d?,$1jCMh-2Ta.^]PNaT9KU?W-Co/tWF!U7ZRS.9FmC)nrrOg"#5%~>
+endstream
+endobj
+11 0 obj
+<<
+/Contents 12 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1571
+>>
+stream
+Gau0E9lo&I&A@[:m#fC8#eg<\PK)j\C#(c6bqgDCJn;q9iK.#EpXaWY+c<RqNZ:@F)&jd)D]di=GI\Cg$lDP14^S5;R)-C1":0_7%1nOZbW`qtX@UsDE#Bmk/gFV@68TfO.o%K8U,aG<\tukY$!\p5R+*%1L=lpV5L%UXHNg`o0RN1q^)*9@9S-XZ;'dL3=2jn8&Ocl,!&7_mbQ/$,Q%&!!"8Bn*5#EFbE"!/uZZ`:&8*Fc!L>''6D1)qQg+5=lK$3`OioB.$$&pUWQR>ag*iV9475Ps%rJ9LQY6@3+*XVuJVcsog@%`GY`<*%H3X[$9s5+FeIYMFd:O1Y9@R9`u1jYPq,;gZCK9(jjrg1C6cH^o(]9jR!TkP$<+h7pG6*b:!'oaC8D'-&M+tt8e_o'oVaUr^1mK^5,h,V.5MU+O8I#R9In;5^%;a*7AgEE11Wq)NU/96sd&[/iM2pG?<<]6ia%+/gc>RpJ"N&jLt=,2T5hVYp<'H/7l]G_'A=+c<1g6JWV\1H6KrI&O,.Te;`P,Gs5E1C!iLf]%HFaLMM6dE&8'uG?o>^kHsIn@>ORKCGh<,b1g+XK@?<3bYnSYFI()Xqf*T1OSJkJ2l\m$kT"!uj;[IP;;t,"sI30Em2@)u4m\rf9`u5q<obS@saj4lSBFZroHr=#b@7S\'LW3Fj\^TD%>*ir@!@O`4+E<(BNCPK]0qGoB6em^7+[Vi`2aa=ISBfibrt&[8ok?0<7a=&U_CWi#-nC3m6(/8&>[@RS"PZ*pQ.Jj%jiN`I>>r/=7D%as$=h8L]KQ_h=gZ]o0E5'`+0,`bH;>Tl+(Oub3UW8i2fj2NY<&&+I;5+J60e&d%gX?t<ubZGM<&N>(,;hCTS^^>,C*3k)*B`JK$bh^.-jOm^VFfKF3W025[$E@o3U3^K.QG?@Pr"E.n+m7&aA4WKB6WXf,b<1B;@cX/jJf$KqXrp3&LZW3Q9@rQj'1XIe.\o$9UC5hZ=#m+M)-^U4+p+'_)bb<1GPAN4:Ja?@Qe`#F,E/lH[]u#f$*-$[8dPrS4ii]rTFuT=^Ja]C6TH(-(E%ONMKqRC8#ktO.31]RiVL"1(ZU7WdYQn?9GZm,s#Vm4A4T_18seel+=cIHpsj!6FqO3?^OFMY/7@iFH^r3jrf\d#)+B3/Z#(<>DC<71&2lWV"Tc/70?F5<F:)S]*?IfrfP&?4@MfB**8jgSaaq^7FG0T4&6PbKLoV4/J]0MP"D0(f"NK1m7I4QhEAT?..YVt[+DJb#3O"2JQdsSNA]k*\#ujXU!S9KQq91IaDP)3>6\69N_HMSCcrb?BXBF'?&r'Tu:#54R1ie6[*1mD\>76p=+lLrDn?;4!\.2Q:I0BRZ#s.h-,<.LNg\CTu2Qg?Z0K?<:R/,)kJt&F+N%D@V8c"3eW-bJt"";_`gph6WT"!$;9uRsogsQ\A[due2KU'*S?imUBK6nOCmX3]1D2/@3gTBP6>m+n\_J2G%7Jnbc@1e9gpOA[D1"VD=fHc)Vs$dLp_$oWN9P7dOReaNLK3c8ek>m_+1N!-rH5DY-\$^+(IW1i`9Sn3IT_K$0o1fS~>
+endstream
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1720
+>>
+stream
+Gau0E?#SIU'Rf_Z\;tNoZJmgra10BUX\76b_"M/D:h%FA.uC5n0?AV@5`2F'Oq`p.+_XIsi]Z;3Q\S'VL(#iQiV-%ME&r^IB,E=Rkq-:t(ed03Vs,VdfAUn-<4n2GbqN1K0[U:B5Zfau))M`Y"39=t8jnA2J/(a.)#p!W%'VZEr<C`[50T)8l;9$];i-=k!cG$cNtK6lE2EZ`9WO*QiZaS$(EinC,JQGfJ6@-;n:ospRC=clMgWq5eHXrud?e.c/:m6e$"rQg^%=3iIiVrci*h;Ts"oX2%2f^#JRfCt^sEoXIJ^@up^SibT`\`nq*7#eRZ7NWaYH@[/+@9B,Ys`.Z^#5_7X\MSJa+dSIKqedpA#[l5Z,-70r0aF\')(ia=@?7i6!oG^$$%rYR#9!BBqhp30"9Ab):9G"KEZ_2d=cRF6A>;s4`(n,t3ZF.MS.dQ#Lk&0]iE2(K_Mu(6^Qoce]'baGd4*5'\I[![:7?JUWN17][V.O%#3U,!"D;ih[g37Vdh>5Ss^,2..a);&eE3l](@ROPWg%+Y6"oSBj*sqr3HGZ6;0'c0N*?-6OS=)+r6W8lD-oCVLC3OOWFH2N<-0?4DpM8Wkl:R\;D@Nu3jrbN;6%o@6L=J-qZQTlm`L"o(g.RA?R5;mb_pD2HPPW/Z@YP30-kI8.B"`X&8gpTH12]`JNZ!K4D(1TR3T>?dPFKnAf1c/Y)4h6QE8;n4#:;hK_W:K)\.UHG())<+4bI80?&'Gl'_;27uBJ<1Jq,>@I:Irc?4P,,\+PlkG?;13*bB:;-!BE1Z1HBUFsYg"D?!2'*Z]^-@al)V-C0.6J-0^Y&bkUO-l=6Y))Ts"KG;dZFdGCp_n&%/7:J#*hhLR1E[0-)ci&T+I_Y'&=E\P?i<b=Flk3np]XV-^u*E(p(6cBT$X<.llZ3EJ\4ed=+sA>E9?6T&7<<^nNfm!1VciA2Ll=139rr<$^Fj$0!FGt&d$!gF,M.l<9q?;uQQWOV*dirItC*^m(ZpqC"A+7mNr2P0)m;#gheA25?TSFcRfT<['/,jlrIgUlF>)CS8PldX_D`luHRh3fUMmfas0.W_E`q>aW0J;N.+)_"!57Hd(IAhAEddV#Zo'hBhb3&3N>S=4b,R3m-3X_1&M>mg<`?%aH)"lMr++DS#8i+VH%c6q*4bDSPOlV8$E/hd2A+M-k1@/B-Vl07<kn(U;t&Wg<,,S,mpD1^1IQaM$6k1AbKh6RTYZO"cX5JV+((%-d;Bs,tASf:a[pW\2hEjbRtLkh>8WA=4<h:QWoF>En]PN,$J$B?CTG`&%8oQE1kds8O.,&p!f#KjXSGPQI3^5gD+OWV(A`j?g?RF4;?n)9Bha%0\4Ei'>CP%0@T;en"D(2e!\3\k^+*DKM,jo9T]lZ?-L%P-DnVpYkTSFN/1Fh4Ti':SYO!Ec"<AV,6'(5Hi%/mj'#h9<^dY9T>_(3U+dd)'71!ia\"L#2&rV^m83H_L`LW?u$cp&cTH4]sWQ-.'[Ynaj'@LG\T9^K#Lkp[Sf%<;7-6^o21bJl*[^A9>.fSZXFRP4Z_lO=W-?><VhUM,%"'HI7>N>A'=-a-8'DRW9F0:%uNGJ9Ju1^APlQdVs$f*RG+op-2?gDs]nuc\$RtU:N!PASMHOVCD)Apb0B7%>'G=>LtEES8I!L[(A-@q9F\6cG[?^WneL?c)h)[FPn]t2s*;GM9!$NR!]r!mi:-"k^W=gj&l~>
+endstream
+endobj
+15 0 obj
+<<
+/Author (Gazi Tafannum)
+/CreationDate (D\07220261219025543\05508\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261219025543\05508\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Library Management Project Report)
+/Trapped /False
+>>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000162 00000 n 
+0000000361 00000 n 
+0000003795 00000 n 
+0000003846 00000 n 
+0000003953 00000 n 
+0000004065 00000 n 
+0000004180 00000 n 
+0000004380 00000 n 
+0000005493 00000 n 
+0000005694 00000 n 
+0000007358 00000 n 
+0000007559 00000 n 
+0000009372 00000 n 
+trailer
+<<
+/Size 16
+/Root 1 0 R
+/Info 15 0 R
+/ID [ <198f84278ebd5fd28364820b1ef12456> <198f84278ebd5fd28364820b1ef12456> ]
+>>
+startxref
+9709
+%%EOF
